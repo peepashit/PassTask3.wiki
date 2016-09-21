@@ -19,16 +19,15 @@ Each player will have one of the following ships:
 - Battleship (5 squares)
 - Carrier (8 squares)
 
-The ships can be positioned anywhere on the grid, either horizontally or vertically as long as they do not intercept each other.
-The game is turn based, therefore, when commence, the first player will have to target a coordinate on the grid to attack.
-If there is a ship on that coordinate, a "hit" is issued, otherwise, it is a "miss".
-A player wins when all ships are destroyed but hitting all the correct coordinates containing the ships (a total of 23 squares).
-
 #Game Screen and flow:
 
 
 #User Interface:
 
 #Gameplay:
+The ships can be positioned anywhere on the grid, either horizontally or vertically as long as they do not intercept each other.
+The game is turn based, therefore, when commence, the first player will have to target a coordinate on the grid to attack.
+If there is a ship on that coordinate, a "hit" is issued, otherwise, it is a "miss".
+A player wins when all ships are destroyed but hitting all the correct coordinates containing the ships (a total of 23 squares).
 
 #Assets:
